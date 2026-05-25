@@ -10,7 +10,7 @@
 
 **A production-ready automation bot that replaces hours of manual Xero data work with a single Telegram command.**
 
-[▶ Watch Demo](https://youtu.be/YVJO9szzQ5I?si=wqt-3ilzlVfg96XJ) · [Report Bug](../../issues) · [Request Feature](../../issues)
+[▶ Watch Demo](https://youtu.be/w3uywSOa-Zs) · [Report Bug](../../issues) · [Request Feature](../../issues)
 
 </div>
 
@@ -48,7 +48,7 @@ A fully automated pipeline controlled via Telegram:
 
 ## 🎬 Demo
 
-[![Demo Video](https://img.shields.io/badge/▶%20Watch%20Demo-YouTube-FF0000?style=for-the-badge&logo=youtube)](https://youtu.be/YVJO9szzQ5I?si=wqt-3ilzlVfg96XJ)
+[![Demo Video](https://img.shields.io/badge/▶%20Watch%20Demo-YouTube-FF0000?style=for-the-badge&logo=youtube)](https://youtu.be/w3uywSOa-Zs)
 
 The demo shows:
 - Sending a Telegram command to trigger a full run
