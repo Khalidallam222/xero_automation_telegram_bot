@@ -59,6 +59,8 @@ The demo shows:
 
 ## 🏗️ Architecture
 
+![System Diagram](docs/architecture.png)
+
 ```
 ┌─────────────────────────────────────────────────────────────┐
 │                     TRIGGER LAYER                           │
@@ -116,7 +118,8 @@ The demo shows:
 
 ```
 xero-bot/
-│
+├── docs/
+│   └── architecture.png   ← your diagram here
 ├── config.py                       # Centralized config — loads all vars from .env
 ├── credentials.py                  # Backward-compat shim → re-exports from config
 ├── .env.example                    # Template — copy to .env and fill in secrets
