@@ -1,0 +1,35 @@
+# Secrets
+.env
+credentials_real.py
+
+# Xero tokens (contain live access tokens)
+xero_tokens.json
+
+# Scraped data (client data)
+accrec-sales/*.xlsx
+accrec-sales/*.txt
+accpay-bills/*.xlsx
+accpay-bills/*.txt
+
+# Pipeline outputs
+xero_invoices_final.xlsx
+xero_bills_final.xlsx
+
+# Browser session (contains login cookies)
+chrome_profile/
+/tmp/xero_chrome_session/
+
+# Last run timestamps
+invoices_last_run_date.txt
+bills_last_run_date.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
